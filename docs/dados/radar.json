@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-25T02:45:40+00:00",
+  "generated_at": "2026-12-25T17:55:27+00:00",
   "observacao": "Correspondencias nao confirmam aprovacao, reprovacao, elegibilidade nem prazo.",
   "fontes": [
     {
@@ -8,7 +8,7 @@
       "nome": "PNAB Praia Grande",
       "url": "https://www2.praiagrande.sp.gov.br/secretarias/cultura-turismo/lei-aldir-blanc",
       "situacao": "ok",
-      "verificado_em": "2026-12-25T02:45:40+00:00",
+      "verificado_em": "2026-12-25T17:55:27+00:00",
       "documentos_localizados": 85,
       "documentos_lidos": 12,
       "detalhe": ""
@@ -18,7 +18,7 @@
       "nome": "Lei Paulo Gustavo Praia Grande",
       "url": "https://www2.praiagrande.sp.gov.br/secretarias/cultura-turismo/lei-paulo-gustavo",
       "situacao": "ok",
-      "verificado_em": "2026-12-25T02:45:40+00:00",
+      "verificado_em": "2026-12-25T17:55:27+00:00",
       "documentos_localizados": 36,
       "documentos_lidos": 12,
       "detalhe": ""
@@ -27,16 +27,16 @@
       "id": "diario_pg",
       "nome": "Diário Oficial Praia Grande",
       "url": "https://plenussistemas.dioenet.com.br/list/praia-grande",
-      "situacao": "parcial",
-      "verificado_em": "2026-12-25T02:45:40+00:00",
-      "documentos_localizados": 0,
-      "documentos_lidos": 0,
-      "detalhe": "Pagina acessivel, mas sem links reconhecidos."
+      "situacao": "ok",
+      "verificado_em": "2026-12-25T17:55:27+00:00",
+      "documentos_localizados": 7,
+      "documentos_lidos": 7,
+      "detalhe": ""
     }
   ],
   "rotacao": {
-    "pnab_pg": 28,
-    "lpg_pg": 0,
+    "pnab_pg": 40,
+    "lpg_pg": 12,
     "diario_pg": 0
   },
   "publicacoes": [
@@ -50,9 +50,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-24T17:55:15+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "",
-      "ultima_leitura": "2026-12-24T17:55:15+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "ff2e821477adbc6c9575",
@@ -64,9 +64,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-24T17:55:15+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "",
-      "ultima_leitura": "2026-12-24T17:55:15+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "92a9de7cfb4cee6e51f2",
@@ -78,9 +78,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-24T17:55:15+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "",
-      "ultima_leitura": "2026-12-24T17:55:15+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "5d14373146ad7216bfd0",
@@ -92,9 +92,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-24T17:55:15+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "",
-      "ultima_leitura": "2026-12-24T17:55:15+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "55816a7ba18bc1ac3487",
@@ -106,9 +106,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-24T17:55:15+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "",
-      "ultima_leitura": "2026-12-24T17:55:15+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "2aa3bf53f7747e5d85e8",
@@ -120,9 +120,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-24T17:55:15+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "",
-      "ultima_leitura": "2026-12-24T17:55:15+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "1eaf2d8bff398ff1c38f",
@@ -134,9 +134,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-24T17:55:15+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "",
-      "ultima_leitura": "2026-12-24T17:55:15+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "b4e9ada7fd4d4e782d95",
@@ -148,7 +148,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-18",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -162,7 +162,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-18",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -176,7 +176,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-18",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -190,7 +190,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-18",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -204,7 +204,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-18",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -330,7 +330,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-14",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -344,7 +344,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-14",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -358,7 +358,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-14",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -372,7 +372,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-14",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -386,7 +386,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-14",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -400,7 +400,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-14",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -414,7 +414,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-14",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -512,7 +512,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-09",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -526,7 +526,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-09",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -540,7 +540,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-09",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -554,7 +554,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-09",
       "ultima_leitura": "2026-12-24T17:55:15+00:00"
     },
@@ -610,7 +610,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-07",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -624,7 +624,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-07",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -638,7 +638,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-06",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -652,7 +652,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-06",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -666,7 +666,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-06",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -680,7 +680,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-06",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -694,7 +694,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-06",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -708,7 +708,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-12-06",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -806,7 +806,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-27",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -848,7 +848,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-26",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -862,7 +862,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-26",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -876,7 +876,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-26",
       "ultima_leitura": "2026-12-25T02:45:40+00:00"
     },
@@ -890,9 +890,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-26",
-      "ultima_leitura": "2026-12-21T20:25:40+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "f736f846aeb375069c21",
@@ -904,9 +904,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-26",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "b08325db5cd701ab0938",
@@ -918,9 +918,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-26",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "18ac1ad582f3d4936536",
@@ -932,9 +932,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-26",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "93d1af5ca7d4f75d865f",
@@ -1044,9 +1044,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-19",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "aa2429b50183385a3dd9",
@@ -1058,9 +1058,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-19",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "58849e7b1b2ccda6c32e",
@@ -1114,9 +1114,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-16",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "1f4bc336ba2c29325bc5",
@@ -1156,9 +1156,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-12",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "1f9ad53721a53cf3843f",
@@ -1170,9 +1170,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-12",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "ece121216820e1a6e80f",
@@ -1296,9 +1296,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "131b6d09ecd858afe48b",
@@ -1310,9 +1310,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "6b07d4b296c2a4e30bd9",
@@ -1324,9 +1324,9 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
-      "ultima_leitura": "2026-12-22T03:29:13+00:00"
+      "ultima_leitura": "2026-12-25T17:55:27+00:00"
     },
     {
       "id": "c7c0d817ee0650a1cbda",
@@ -1338,7 +1338,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
       "ultima_leitura": "2026-12-22T03:29:13+00:00"
     },
@@ -1352,7 +1352,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1366,7 +1366,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1380,7 +1380,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1394,7 +1394,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-06",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1408,7 +1408,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-05",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1422,7 +1422,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-05",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1436,7 +1436,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-05",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1450,7 +1450,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-05",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1464,7 +1464,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-05",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1478,7 +1478,7 @@
       "base_inicial": false,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-11-05",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1632,7 +1632,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-29",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1646,7 +1646,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-22T18:14:17+00:00"
     },
@@ -1660,7 +1660,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1674,7 +1674,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1688,7 +1688,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1702,7 +1702,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1716,7 +1716,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1730,7 +1730,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1744,7 +1744,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-24",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1758,7 +1758,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-22",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1772,7 +1772,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1786,7 +1786,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1800,7 +1800,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1814,7 +1814,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T02:52:11+00:00"
     },
@@ -1828,7 +1828,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1842,7 +1842,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1856,7 +1856,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1870,7 +1870,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1884,7 +1884,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1898,7 +1898,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1912,7 +1912,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1926,7 +1926,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1940,7 +1940,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1954,7 +1954,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1968,7 +1968,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1982,7 +1982,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-20",
       "ultima_leitura": "2026-12-23T18:11:23+00:00"
     },
@@ -1996,7 +1996,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-14",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -2010,7 +2010,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-09",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -2024,7 +2024,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-09",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -2038,7 +2038,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-09",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -2052,7 +2052,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-09",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -2066,7 +2066,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-09",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -2080,7 +2080,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-09",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
@@ -2094,7 +2094,7 @@
       "base_inicial": true,
       "revisao": "Pendente",
       "resumo": "Publicacao localizada; conferir original.",
-      "ultima_localizacao": "2026-12-25T02:45:40+00:00",
+      "ultima_localizacao": "2026-12-25T17:55:27+00:00",
       "data_no_arquivo": "2026-10-09",
       "ultima_leitura": "2026-12-24T02:54:17+00:00"
     },
